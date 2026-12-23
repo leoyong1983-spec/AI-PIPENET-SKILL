@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+AGENTCODING/
+*.[sS][dD][fF]
+*.[sS][lL][fF]
+*.[oO][uU][tT]
+*.[rR][eE][sS]
+*.[xX][mM][lL]
+*.[zZ][iI][pP]
